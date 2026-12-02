@@ -1,6 +1,6 @@
 (function(){
-var KEY='updates-v1';
-var st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+var KEY='site-updates-v1';
+var st={};try{st=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem('updates-v1')||'{}')}catch(e){}
 var cur=(location.hash||'').slice(1)||SITES[0].id;
 function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
