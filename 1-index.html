@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحديثات مواقعك · اختار اللي ننفذه</title>
+<meta name="theme-color" content="#4f8a7b">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>تحديثات مواقعك</h1>
+    <p>كل اقتراح تحت حقيقي ومكتوب جنبه ليه مهم وهياخد قد إيه. دوس <b>ننفذ</b> أو <b>مش دلوقتي</b> على كل واحد، وفي الآخر دوس زرار الإرسال وهيفتحلك واتساب برسالة جاهزة بقراراتك.</p>
+    <p class="muted">اختياراتك بتتحفظ على تليفونك لحد ما تبعتها. مفيش حاجة بتتنفذ قبل ما أنت تبعت.</p>
+  </header>
+  <nav id="tabs" aria-label="المواقع"></nav>
+  <main id="app"></main>
+  <footer>الاقتراحات دي مبنية على اللي ظاهر فعلًا في كل موقع النهارده. مفيش وعود بتحديث كل ثانية، كل اقتراح له قراره.</footer>
+</div>
+<div id="bar" class="bar" hidden>
+  <div class="count"><span id="n">0</span> قرار</div>
+  <button id="send" class="primary">ابعت قراراتي على واتساب</button>
+  <button id="copy">نسخ</button>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
