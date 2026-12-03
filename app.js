@@ -12,6 +12,7 @@ function render(){
   var w=el('section','site');
   w.appendChild(el('h2','',s.name+' · '+s.what));
   var u=el('div','url muted');var a=el('a','',s.url);a.href=s.url;a.target='_blank';a.rel='noopener';u.appendChild(a);w.appendChild(u);
+  if(s.done&&s.done.length){var dn=el('div','card yes');dn.appendChild(el('h3','','اتنفذ فعلًا'));var ul=el('ul');s.done.forEach(function(t){ul.appendChild(el('li','',t))});dn.appendChild(ul);w.appendChild(dn)}
   s.items.forEach(function(it){
     var d=st[it.id];
     var c=el('div','card'+(d==='yes'?' yes':d==='no'?' no':''));
