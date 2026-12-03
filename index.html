@@ -7,14 +7,38 @@
 <meta name="theme-color" content="#12141a">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="style.css">
+<style>
+.log{margin:26px 0 6px}
+.log h2{font-size:clamp(22px,3.2vw,30px);line-height:1.35;font-weight:800;letter-spacing:-.5px;margin:0 0 6px}
+.log .day{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-top:14px}
+.log .day h3{margin:0 0 10px;font-size:14.5px;font-weight:800;color:var(--accent-2);background:var(--soft);display:inline-block;border-radius:8px;padding:4px 16px}
+.log ul{margin:0;padding-inline-start:20px}
+.log li{margin:9px 0;font-size:15.5px;line-height:1.7;color:var(--ink-2)}
+.log li b{color:var(--ink)}
+</style>
 </head>
 <body>
 <div class="page">
   <header>
     <h1>تحديثات مواقعك</h1>
-    <p>كل اقتراح تحت حقيقي ومكتوب جنبه ليه مهم وهياخد قد إيه. دوس <b>ننفذ</b> أو <b>مش دلوقتي</b> على كل واحد، وفي الآخر دوس زرار الإرسال وهيفتحلك واتساب برسالة جاهزة بقراراتك.</p>
+    <p>تحت فيه <b>الجديد</b> اللي اتنفذ فعلًا بتاريخه، وبعده كل اقتراح لسه محتاج قرارك: مكتوب جنبه ليه مهم وهياخد قد إيه. دوس <b>ننفذ</b> أو <b>مش دلوقتي</b> على كل واحد، وفي الآخر دوس زرار الإرسال وهيفتحلك واتساب برسالة جاهزة بقراراتك.</p>
     <p class="muted">اختياراتك بتتحفظ على تليفونك لحد ما تبعتها. مفيش حاجة بتتنفذ قبل ما أنت تبعت.</p>
   </header>
+  <section class="log" aria-labelledby="logh">
+    <h2 id="logh">الجديد</h2>
+    <p class="muted">كل بند هنا اتأكدت منه على الموقع نفسه قبل ما يتكتب. الأحدث فوق.</p>
+    <article class="day">
+      <h3>٣ ديسمبر ٢٠٢٦</h3>
+      <ul>
+        <li><b>كل المواقع</b> بقت على <span dir="ltr">qalabi.github.io</span>، والروابط القديمة على الحساب القديم وقفت.</li>
+        <li><b>الوظائف</b>: بقى عالمي بعدّاد دول — 4,354 إعلان من 14 مصدر، وتختار الدولة، والإعلانات بتتسحب من جديد كل يوم.</li>
+        <li><b>دليل العيادات</b>: نسخة عالمية على موقع لوحدها — 177 دولة، منها 20 دولة عليها خريطة بس من غير سجلات منشآت.</li>
+        <li><b>منتدى الكتب</b>: صفحة المكتبة المجانية، وقسم الروايات، و«انشر كتابك».</li>
+        <li><b>فحص الفواتير</b>: وضع «فحص ملف مقابل متطلباتك»، وملف بلد للمعايير (مصر والسعودية والإمارات).</li>
+        <li><b>قالبي</b>: كتالوج بـ6 قوالب كل واحد بديمو حي، والطلب من فورم والدفع مش على الصفحة.</li>
+      </ul>
+    </article>
+  </section>
   <nav id="tabs" aria-label="المواقع"></nav>
   <main id="app"></main>
   <footer>الاقتراحات دي مبنية على اللي ظاهر فعلًا في كل موقع النهارده. مفيش وعود بتحديث كل ثانية، كل اقتراح له قراره.</footer>
